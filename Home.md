@@ -9,6 +9,8 @@ Documentación del proyecto **NexusLib** — biblioteca personal compartida en p
   motion y el criterio generalizable a otros proyectos (fuente de verdad visual)
 - [[Pruebas]] — checklist de verificación pre-deploy (estático, DB, live,
   manual, post-deploy)
+- [[Normas]] — reglas obligatorias: git/deploy, DB espejo, diseño,
+  no-regresión, verificación
 
 ## Documentos en el repo
 
